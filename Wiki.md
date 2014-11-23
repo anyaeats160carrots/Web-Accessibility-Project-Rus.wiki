@@ -22,17 +22,16 @@ The view when a user scrolls down
 
 The actual code-checking page. User can submit his HTML and CSS code here and get a feedback.
 
-(submission pic)
+![](https://raw.githubusercontent.com/anyaeats160carrots/Web-Accessibility-Project-Rus/master/images/submission.jpg)
 
 ##About
 
 This page contains the summary from the Home page, the link to the WSAG guidelines, and the invitation to contribute to the project
 
-(about pic)
+![](https://raw.githubusercontent.com/anyaeats160carrots/Web-Accessibility-Project-Rus/master/images/about.jpg)
 
 ##Reporting
 
 This page contains a list of reported inaccessible websites and the form to report a website. The goal of this page is to raise awareness and motivate website owners to improve their site accessibility.
 
-(reporting pic)
-
+![](https://raw.githubusercontent.com/anyaeats160carrots/Web-Accessibility-Project-Rus/master/images/reporting.jpg)
