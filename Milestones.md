@@ -1,4 +1,4 @@
-Milestone 1
+##Milestone 1
 
 Date: December 1, 2014
 
@@ -11,7 +11,7 @@ Deliverables:
 - Accessible design, compliant with WSAG 2.0 standards
 - Adequate to front-end needs security checks
 
-Milestone 2
+##Milestone 2
 
 Date: December 10, 2014
 
@@ -21,7 +21,7 @@ Deliverables:
 - A set of unit tests for the server-side application
 - Necessary security precautions 
 
-Milestone 3
+##Milestone 3
 
 Date: January 15, 2015
 
@@ -29,7 +29,7 @@ Deliverables:
 - Automated tests for the front-end
 - Peer reviews and alpha-testing + follow up enhancement
 
-Milestone 4
+##Milestone 4
 
 Date: February 1, 2015
 
@@ -37,6 +37,6 @@ Deliverables:
 - Plug-in for basic code accessibility check
 - Contact concerned NGO's in Russia and inform them about the resource
 
-Moving forward
+##Moving forward
 - Implement more of WSAG 2.0 guidelines checks
 - Enhancement based on reviews
