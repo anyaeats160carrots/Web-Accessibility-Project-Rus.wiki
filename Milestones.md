@@ -37,5 +37,5 @@ Deliverables:
 - Contact concerned NGO's in Russia and inform them about the resource
 
 ##Moving forward
-- Implement more of WSAG 2.0 guidelines checks
+- Implement more of WCAG 2.0 guidelines checks
 - Enhancement based on reviews
