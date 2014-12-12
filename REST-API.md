@@ -1,12 +1,13 @@
 # REST API
 
-## Request
+### Request
     POST /hasAlts HTTP/1.1
 
-### Required Headers 
-Content-Length, Content-Type: text/html
+#### Required Headers 
+Content-Length
+Content-Type: text/html
 
-###Response
+### Response
 
 
 ### Description
@@ -15,7 +16,7 @@ Checks if all All non-text content that is presented to the user has a text alte
 
 More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-all
 
-### Sample request and response
+#### Example
 
     POST /uniqueIds
 
