@@ -1,11 +1,21 @@
 # REST API
 
+## Request
+    POST /hasAlts HTTP/1.1
 
-    POST /hasAlts
+### Required Headers 
+Content-Length, Content-Type: text/html
+
+###Response
+
+
+### Description
 
 Checks if all All non-text content that is presented to the user has a text alternative. Returns true if they do, false if they don't. 
 
 More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-all
+
+### Sample request and response
 
     POST /uniqueIds
 
