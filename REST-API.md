@@ -18,12 +18,35 @@ More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-al
 
 #### Example
 
-    POST /uniqueIds
+### Request
+    POST /uniqueIds HTTP/1.1
+
+#### Required Headers 
+Content-Length
+Content-Type: text/html
+
+### Response
+
+
+### Description
 
 Checks if elements do not contain duplicate attributes, and any IDs are unique. Returns true if they do, false if they don't. 
 
 More on this guideline: http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-parses
 
-    POST /all
+#### Example
+
+### Request
+    POST /all HTTP/1.1
+
+#### Required Headers 
+Content-Length
+Content-Type: text/html
+
+### Response
+
+
+### Description
 
 Checks for all currently implemented requirements. Returns the list of not passed requirements.
+#### Example
