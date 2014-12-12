@@ -11,7 +11,7 @@ Currently the web service have the following capabilities:
 
 * Users can report inaccessible websites and view the list of reported websites to motivate owners to change their design. The list of websites is stored in the relational database.
 
-screenshot 2
+![reporting page screenshot](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/reportingNew.png)
 
 Database schema:
 
