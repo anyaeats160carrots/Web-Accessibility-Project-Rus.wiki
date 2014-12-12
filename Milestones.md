@@ -8,12 +8,11 @@ Deliverables:
     - implemented styling for all pages
     - responsive design tested on different devices
     - custom background picture
-- Accessible design, compliant with WSAG 2.0 standards
-- Adequate to front-end needs security checks
+- Accessible design, compliant with WCAG 2.0 standards
 
 ##Milestone 2
 
-Date: December 10, 2014
+Date: December 12, 2014
 
 Deliverables:
 - A fully functioning Node.js server-side application, implementing the REST API
