@@ -1,0 +1,16 @@
+# Current website status report
+
+This web service provides an easy way for website owners to check if their services are accessible (compliant with [WCAG 2.0](http://www.w3.org/TR/WCAG20/)). 
+
+Currently the web service have the following capabilities:
+* Users can submit their html/css code on the website and get a list of requirements they do not follow in Russian language. Currently the web service checks for two requirements: [unique id's throughout the document](http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-parses) and [alt tags for media objects](http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-all). See [REST API page](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/wiki/REST-API) for details on the requirements checks.
+
+screenshot 1
+
+* Users can report inaccessible websites and view the list of reported websites to motivate owners to change their design. The list of websites is stored in the relational database.
+
+screenshot 2
+
+Database schema:
+
+See [Milestines page](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/wiki/Milestones) for future work.
