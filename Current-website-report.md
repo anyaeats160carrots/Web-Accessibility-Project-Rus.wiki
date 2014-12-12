@@ -7,14 +7,14 @@ This web service provides an easy way for website owners to check if their servi
 Currently the web service have the following capabilities:
 * Users can submit their html/css code on the website and get a list of requirements they do not follow in Russian language. Currently the web service checks for two requirements: [unique id's throughout the document](http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-parses) and [alt tags for media objects](http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-all). See [REST API page](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/wiki/REST-API) for details on the requirements checks.
 
-![submission page screenshot](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/SubmitN.jpg)
+![submission page screenshot](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/SubmitN.JPG)
 
 * Users can report inaccessible websites and view the list of reported websites to motivate owners to change their design. The list of websites is stored in the relational database.
 
-![reporting page screenshot](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/ReportN.jpg)
+![reporting page screenshot](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/ReportN.JPG)
 
 Database schema:
 
-![database diagram](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/diagram.jpg)
+![database diagram](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/diagram.JPG)
 
 See [Milestones page](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/wiki/Milestones) for future work.
