@@ -1,4 +1,4 @@
-# REST API
+# API
 
 ### Request
     POST https://cya.azure-mobile.net/hasalts HTTP/1.1
@@ -7,16 +7,19 @@
 Content-Length
 Content-Type: text/html
 
-### Response
+#### Response
+Status code: 200 (OK)
+Headers: Content-length, Content-type
+Response body:
+If the code passed the test { passed: true }
+If the code did not pass the test { passed: false }
 
-
-### Description
-
+#### Description
 Checks if all All non-text content that is presented to the user has a text alternative. Returns true if they do, false if they don't. 
-
 More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-all
 
 #### Example
+
 
 ### Request
     POST https://cya.azure-mobile.net/uniqueids HTTP/1.1
@@ -25,13 +28,15 @@ More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-al
 Content-Length
 Content-Type: text/html
 
-### Response
+#### Response
+Status code: 200 (OK)
+Headers: Content-length, Content-type
+Response body:
+If the code passed the test { passed: true }
+If the code did not pass the test { passed: false }
 
-
-### Description
-
+#### Description
 Checks if elements do not contain duplicate attributes, and any IDs are unique. Returns true if they do, false if they don't. 
-
 More on this guideline: http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-parses
 
 #### Example
@@ -43,10 +48,13 @@ More on this guideline: http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-
 Content-Length
 Content-Type: text/html
 
-### Response
+#### Response
+Status code: 200 (OK)
+Headers: Content-length, Content-type
+Response body:
+{ not-passed: [<requrment-number>*]}
 
+#### Description
+Checks for all currently implemented requirements. Returns the list of not passed requirements (requirement number in WCAG 2.0).
 
-### Description
-
-Checks for all currently implemented requirements. Returns the list of not passed requirements.
 #### Example
