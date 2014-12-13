@@ -1,7 +1,7 @@
 # REST API
 
 ### Request
-    POST /hasAlts HTTP/1.1
+    POST https://cya.azure-mobile.net/hasalts HTTP/1.1
 
 #### Required Headers 
 Content-Length
@@ -19,7 +19,7 @@ More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-al
 #### Example
 
 ### Request
-    POST /uniqueIds HTTP/1.1
+    POST https://cya.azure-mobile.net/uniqueids HTTP/1.1
 
 #### Required Headers 
 Content-Length
@@ -37,7 +37,7 @@ More on this guideline: http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-
 #### Example
 
 ### Request
-    POST /all HTTP/1.1
+    POST https://cya.azure-mobile.net/all HTTP/1.1
 
 #### Required Headers 
 Content-Length
