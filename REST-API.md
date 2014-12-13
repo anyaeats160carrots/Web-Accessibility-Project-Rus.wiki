@@ -4,8 +4,8 @@
     POST https://cya.azure-mobile.net/api/hasalts HTTP/1.1
 
 #### Required Headers 
-Content-Length
-Content-Type: text/html
+Content-Length  
+Content-Type: text/html  
 
 #### Response
 Status code: 200 (OK)
