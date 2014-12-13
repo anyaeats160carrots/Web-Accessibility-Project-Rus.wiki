@@ -15,8 +15,8 @@ Deliverables:
 Date: December 12, 2014
 
 Deliverables:
-- A fully functioning Node.js server-side application, implementing the REST API
-- A discrete REST API documentation
+- A fully functioning Node.js server-side application, implementing the [API](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/wiki/API)
+- A discrete API documentation
 - A set of unit tests for the server-side application
 - Necessary security precautions 
 
