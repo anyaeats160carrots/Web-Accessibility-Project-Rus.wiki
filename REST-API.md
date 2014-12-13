@@ -8,14 +8,14 @@ Content-Length
 Content-Type: text/html  
 
 #### Response
-Status code: 200 (OK)
-Headers: Content-length, Content-type
-Response body:
-If the code passed the test { passed: true }
-If the code did not pass the test { passed: false }
+Status code: 200 (OK)  
+Headers: Content-length, Content-type  
+Response body:  
+If the code passed the test { passed: true }  
+If the code did not pass the test { passed: false }  
 
 #### Description
-Checks if all All non-text content that is presented to the user has a text alternative. Returns true if they do, false if they don't. 
+Checks if all All non-text content that is presented to the user has a text alternative. Returns true if they do, false if they don't.   
 More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-all
 
 #### Example
@@ -25,18 +25,18 @@ More on this requirement http://www.w3.org/WAI/WCAG20/quickref/#qr-text-equiv-al
     POST https://cya.azure-mobile.net/api/uniqueids HTTP/1.1
 
 #### Required Headers 
-Content-Length
-Content-Type: text/html
+Content-Length  
+Content-Type: text/html  
 
 #### Response
-Status code: 200 (OK)
-Headers: Content-length, Content-type
-Response body:
-If the code passed the test { passed: true }
-If the code did not pass the test { passed: false }
+Status code: 200 (OK)  
+Headers: Content-length, Content-type  
+Response body:  
+If the code passed the test { passed: true }  
+If the code did not pass the test { passed: false }  
 
 #### Description
-Checks if elements do not contain duplicate attributes, and any IDs are unique. Returns true if they do, false if they don't. 
+Checks if elements do not contain duplicate attributes, and any IDs are unique. Returns true if they do, false if they don't.  
 More on this guideline: http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-parses
 
 #### Example
@@ -45,14 +45,14 @@ More on this guideline: http://www.w3.org/WAI/WCAG20/quickref/#qr-ensure-compat-
     POST https://cya.azure-mobile.net/api/all HTTP/1.1
 
 #### Required Headers 
-Content-Length
-Content-Type: text/html
+Content-Length  
+Content-Type: text/html  
 
 #### Response
-Status code: 200 (OK)
-Headers: Content-length, Content-type
-Response body:
-{ not-passed: [<requrment-number>*]}
+Status code: 200 (OK)  
+Headers: Content-length, Content-type  
+Response body:  
+{ not-passed: [<requirment-number>*]}  
 
 #### Description
 Checks for all currently implemented requirements. Returns the list of not passed requirements (requirement number in WCAG 2.0).
