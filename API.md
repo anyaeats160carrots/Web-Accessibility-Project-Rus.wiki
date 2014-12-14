@@ -52,9 +52,11 @@ Content-Type: text/html
 Status code: 200 (OK)  
 Headers: Content-length, Content-type  
 Response body:  
-{ not-passed: [requirment-number*]}  
+{ not-passed: [/requirement/*], passed [/requirement/*]}  
+/requirement/: 
+{ text: /description of the requirement/, link: /link to WCAG page/}
 
 #### Description
-Checks for all currently implemented requirements. Returns the list of not passed requirements (requirement number in WCAG 2.0).
+Checks for all currently implemented requirements. Returns the list of passed and not passed requirements.
 
 #### Example
