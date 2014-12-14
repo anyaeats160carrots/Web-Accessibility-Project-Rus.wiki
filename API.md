@@ -52,7 +52,7 @@ Content-Type: text/html
 Status code: 200 (OK)  
 Headers: Content-length, Content-type  
 Response body:  
-{ failed: [requirement*], passed [requirement*]}  
+{ failed: [requirement(,requirement)], passed [(,requirement)]}  
 requirement: 
 { text: /description of the requirement/, link: /link to WCAG page/}
 
