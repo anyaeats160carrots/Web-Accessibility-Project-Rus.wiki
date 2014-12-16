@@ -15,6 +15,6 @@ Currently the web service have the following capabilities:
 
 Database schema:
 
-![database diagram](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/diagram.JPG)
+![database diagram](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/diagram.PNG)
 
 See [Milestones page](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/wiki/Milestones) for future work.
