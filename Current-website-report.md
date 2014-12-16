@@ -1,6 +1,6 @@
 # Current website status report
 
-This web service provides an easy way for website owners to check if their services are accessible (compliant with [WCAG 2.0](http://www.w3.org/TR/WCAG20/)). The website is hosted on [http://cya.azurewebsites.net/](http://cya.azurewebsites.net/).
+This web service provides an easy way for website owners to check if their services are accessible (compliant with [WCAG 2.0](http://www.w3.org/TR/WCAG20/)). The website is hosted on [http://cya.azurewebsites.net/](http://cya.azurewebsites.net/). The backend API service is hosted on cya.azure-mobile.net.
 
 ![home page screenshot](https://github.com/anyaeats160carrots/Web-Accessibility-Project-Rus/blob/master/images/homeNew.png)
 
